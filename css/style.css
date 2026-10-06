@@ -88,7 +88,17 @@ header p {
    CHAPTERS AND CREDITS
    --------------------------------------------------------------------- */
 
-.chapter,
+.chapter,.chapter-figure {
+  display: flex;
+  flex-wrap: wrap;            /* drop to a new line when tight */
+  gap: 3rem;                  /* space between them */
+  align-items: center;        /* line them up vertically */
+  max-width: 70rem;           /* wider than a text chapter */
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+.chapter-figure .chapter-text { flex: 1 1 20rem; }
+.chapter-figure figure        { flex: 1 1 24rem; margin: 0; }
 footer {
   max-width: 40rem;          /* keeps lines of text short enough to read */
   margin: 0 auto;            /* auto left and right centres the block */
