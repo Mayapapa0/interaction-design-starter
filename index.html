@@ -5,57 +5,91 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Your title here</title>
 
-  <!-- A Google Font. Choose your own at fonts.google.com, copy the <link> tags
-       it gives you over these, then change font-family in css/style.css. -->
+  <!-- Your Google Font. Swap these for the font you chose. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-  <!-- The cover: the first screen the reader sees. -->
-  <header>
-    <h1>This is mayas starter file</h1>
-    <p>
-      A cover, one chapter and a credits block: the start of a one-page scrolling
-      narrative. The type and colours are placeholders for you to replace. The
-      layouts and the scenes are yours to build, starting in Week&nbsp;2.
-    </p>
-    <p>By Your Name &middot; 28 September 2026</p>
-  </header>
 
   <main>
 
-    <!-- A chapter. Copy the whole <section> to make another. -->
-    <section class="chapter">
-      <h2>A chapter is one idea</h2>
-      <p>
-        A scrolling story is not one long article. It is a sequence of chapters,
-        each carrying a single idea. If you cannot say what a chapter is for in
-        one sentence, it is doing two jobs and should be split.
-      </p>
+    <!-- Chapter 1: the corner. Beats 01 and 02 share one held picture.
+         Beat 01 is also the cover, so this page has no <header>. -->
+    <section class="chapter" id="chapter-1-titles">
+      <div class="held">
+        <img src="images/scene-01.svg" alt="Photoshop banner">
+      </div>
+      <div class="beat" id="beat-01-today">
+        <h1>2000's Beauty Closet</h1>
+      </div>
+      <div class="beat" id="beat-02-info1">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium quidem minima tenetur ab necessitatibus qui quaerat veniam ad aliquam dolore!</p>
+      </div>
+      <div class="beat" id="beat-02-info1">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium quidem minima tenetur ab necessitatibus qui quaerat veniam ad aliquam dolore!</p>
+      </div>
     </section>
-<section class="chapter-figure">
-  <div class="chapter-text">
-    <h2>Your heading</h2>
-    <p>…</p>
-  </div>
-  <figure>
-    <img src="images/scene-01.svg" alt="Say what the picture shows.">
-    <figcaption>What it shows, when, and who made it.</figcaption>
-  </figure>
-</section>
+
+    <!-- Chapter 2: examples of 2000s makeup looks. Three beats, each with its own picture and products coming onto screen-->
+    <section class="chapter" id="chapter-2- Image section">
+      <div class="beat" id="beat-03-image">
+        <img src="image" alt=" Exapmle of makeup look 1">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ea odit minus sapiente expedita libero, dolorem illum est neque provident vitae esse temporibus, culpa dolor nihil fuga consectetur reiciendis aperiam corrupti.</p>
+      </div>
+      <div class="beat" id="beat-04-image">
+        <img src="image" alt=" Exapmle of makeup look 2">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam maxime nam nobis assumenda libero sunt nihil debitis? Nesciunt culpa earum atque fugiat inventore delectus, facilis consequatur optio perferendis assumenda temporibus!</p>
+      </div>
+      <div class="beat" id="beat-05-image">
+         <img src="image" alt=" Exapmle of makeup look 3">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam maxime nam nobis assumenda libero sunt nihil debitis? Nesciunt culpa earum atque fugiat inventore delectus, facilis consequatur optio perferendis assumenda temporibus!</p>
+      </div>
+      <div class="beat" id="beat-06-products on screen">
+         <img src="image" alt="makeup product 1">
+      </div>
+      <div class="beat" id="beat-07-products on screen">
+         <img src="image" alt="makeup product 2">
+      </div>
+      <div class="beat" id="beat-08-products on screen">
+         <img src="image" alt="makeup product 3">
+      </div>
+    </section>
+
+    <!-- Chapter 3: Celebrity looks -->
+    <section class="chapter" id="chapter-3-celebrity red carpet looks">
+      <div class="beat" id="beat-09-collage banner with 3 images">
+        <h2>Celebrity looks</h2>
+        <img src="image" alt="image of celebrity makeup look">
+      </div>
+      <div class="beat" id="beat-10-flashing lights come onto screen">
+       <div class="beat" id="beat-11-fashion trends"> 
+        <img src="image" alt="fashion items">
+      </div>
+    </section>
+
+    <!-- Chapter 4: 2010s makeup looks -->
+    <section class="chapter" id="chapter-4-2010s makeup looks">
+      <div class="beat" id="beat-12-filter of screen colour changes">
+        <h2>2010s-2020</h2>
+        <div class="beat"id="beat-13-text appears">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae eaque impedit nisi doloremque quia dolorem quis ut, accusantium facilis eum voluptas quisquam inventore, deserunt perspiciatis dolore. Quod quos quaerat in!</p>
+      </div>
+      <div class="beat" id="beat-14-text appears">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatibus nostrum porro soluta architecto optio id eum! Tempore, autem commodi quidem architecto sed eligendi, cupiditate corporis pariatur iure eveniet et harum?</p>
+      </div>
+<!--interaction- instagram posts-->
+
+    </section>
   </main>
 
-  <!-- Sources and credits. Fill this in as you go. -->
+  <!-- Credits belong to the whole page, so they sit outside the chapters -->
   <footer>
     <h2>Sources and credits</h2>
     <ul>
-      <li>Your first source: publication, title, date, URL.</li>
-      <li>Images: where each one came from and under what licence.</li>
+      <li>Every source and every picture: who, what, where, licence.</li>
     </ul>
   </footer>
 
