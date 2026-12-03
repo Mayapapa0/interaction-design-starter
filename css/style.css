@@ -2,8 +2,25 @@
 /* COLOURS: placeholders. Change them to your own palette. */
 :root {
   --ink:    #1a1a1a;   /* text */
-  --paper:  #ffffff;   /* page background */
+  --paper:  #feeeee;   /* page background */
   --accent: #c0392b;   /* links, and anything you want to stand out */
+}
+
+/* background text*/ 
+
+.background-2000 {
+    position: sticky;
+    top: 50px;
+    font-size: 220px;
+    color: #FF4DC4;
+    opacity: 11%;
+    z-index: 0;
+    height: 0;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
 }
 
 /* BASICS */
