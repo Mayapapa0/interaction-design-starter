@@ -6,6 +6,15 @@
   --accent: #c0392b;   /* links, and anything you want to stand out */
 }
 
+@font-face {
+    font-family: 'vogueregular';
+    src: url('vogue-webfont.woff2') format('woff2'),
+         url('vogue-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
 /* background text*/ 
 
 .background-2000 {
@@ -17,11 +26,11 @@
     z-index: 0;
     height: 0;
 }
-
+/* 
 .content {
     position: relative;
     z-index: 1;
-}
+} */
 
 /* BASICS */
 * {
@@ -44,39 +53,68 @@ a {
   color: var(--accent);
 }
 h1 {
+  font-family: 'vogueregular';
   margin: 0;
   font-size: 3rem;
   line-height: 1.1;
+}
+h2{ 
+  font-family: 'vogueregular';
 }
 
 /* SKELETON PAGE */
 .chapter {
   border-bottom: 3px solid var(--ink);    /* where each chapter ends */
+  min-height: 100svh;
+  position: relative;
+  border: 3px solid blue;
+
 }
 .beat {
-  position: relative;                     /* in front of a held picture */
-  min-height: 100svh;                     /* one screen per beat until proven otherwise */
-  border-bottom: 1px dashed var(--ink);   /* where each beat ends */
+  /* position: relative;                     in front of a held picture */
+  /* min-height: 100svh;                     one screen per beat until proven otherwise */
+  /* border-bottom: 1px dashed var(--ink);   where each beat ends */
 }
 .beat,
 footer {
   max-width: 40rem;                       /* keeps lines of text short */
   margin: 0 auto;                         /* centres the block */
-  padding: 4rem 2rem;
+  /* padding: 4rem 2rem; */
 }
 
-/* A HELD PICTURE: stays in place while its chapter's beats scroll past */
-.held {
-  position: sticky;
-  top: 0;
-  height: 100svh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 
 /* BEAT HEIGHTS: only the beats that need more than one screen */
 #beat-05-notice { min-height: 200svh; }   /* beat 05 holds for a second screen */
 
 /* YOUR STYLES: your layouts and design go below this line */
 
+#beat-01-image {
+  position: absolute;
+  top: 200px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+#beat-02-text {
+  position: absolute;
+  top: 100px;
+  left: -500px;
+  width: 40%;
+}
+
+
+#beat-03-text {
+  position: absolute;
+  top: 300px;
+  right: -500px;
+  width: 40%;
+}
+
+
+#beat-04-image {
+  position: absolute;
+  top: 200px;
+  left: 50%;
+  transform: translateX(-50%);
+}
